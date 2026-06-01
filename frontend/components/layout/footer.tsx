@@ -10,9 +10,9 @@ export function Footer() {
           <div>
             <div className="mb-4 flex items-center gap-2">
               <div className="flex h-8 w-8 items-center justify-center rounded-lg bg-primary text-primary-foreground">
-                <span className="text-sm font-bold">G</span>
+                <span className="text-sm font-bold">E</span>
               </div>
-              <span className="text-lg font-semibold">Grace Church</span>
+              <span className="text-lg font-semibold">Jerusalem Church of Elohim</span>
             </div>
             <p className="text-sm text-muted-foreground leading-relaxed">
               A welcoming community of faith, growing together in love and service.
@@ -75,8 +75,8 @@ export function Footer() {
               <li className="flex items-start gap-2">
                 <MapPin className="mt-0.5 h-4 w-4 text-muted-foreground" />
                 <span className="text-muted-foreground">
-                  123 Faith Street<br />
-                  Springfield, IL 62701
+                  Nairobi<br />
+                  Nairobi, Kenya
                 </span>
               </li>
               <li className="flex items-center gap-2">

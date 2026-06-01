@@ -33,7 +33,7 @@ end
 # Unset irrelevant variables.
 deactivate nondestructive
 
-set -gx VIRTUAL_ENV /home/pc/Development/code/Websites/Elohim/v0/b_poWiODZELY2-1774472970685/backend/venv
+set -gx VIRTUAL_ENV /home/lewis/Development/code/Jerusalem-Church-of-Elohim/backend/venv
 
 set -gx _OLD_VIRTUAL_PATH $PATH
 set -gx PATH "$VIRTUAL_ENV/"bin $PATH

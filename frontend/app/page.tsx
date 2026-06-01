@@ -78,7 +78,7 @@ export default function HomePage() {
               <CardContent className="pt-6">
                 <MapPin className="mx-auto mb-3 h-8 w-8 text-primary" />
                 <h3 className="font-semibold">Location</h3>
-                <p className="text-muted-foreground">Elohim Church, Fort-Ternan</p>
+                <p className="text-muted-foreground">Elohim Church, Nairobi-Kenya</p>
               </CardContent>
             </Card>
           </div>
@@ -204,7 +204,7 @@ export default function HomePage() {
               <h2 className="mb-4 text-3xl font-bold md:text-4xl">Get Connected</h2>
               <p className="mx-auto mb-8 max-w-2xl text-primary-foreground/80">
                 Whether you&apos;re new to faith or have been walking with God for years,
-                there&apos;s a place for you here. Join our community and grow together.
+                there&apos;s a place for you here. Join Elohim community and grow together.
               </p>
               <div className="flex flex-col items-center justify-center gap-4 sm:flex-row">
                 <Button size="lg" variant="secondary" asChild>

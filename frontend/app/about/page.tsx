@@ -32,24 +32,24 @@ const values = [
 
 const leadership = [
   {
-    name: 'Pastor John Smith',
-    role: 'Senior Pastor',
-    description: 'Pastor John has led our congregation for over 15 years, bringing passionate preaching and compassionate leadership.',
+    name: 'Elijah Kiprono Soi',
+    role: 'General Overseer',
+    description: 'Elijah Kiprono Soi has led our congregation for many years, bringing passionate preaching and compassionate leadership.',
   },
   {
-    name: 'Sarah Johnson',
-    role: 'Worship Director',
-    description: 'Sarah leads our worship team with excellence, creating an atmosphere of praise and reverence.',
+    name: 'Pastor Joshua Chepkwony',
+    role: 'National Chairman',
+    description: 'Joshua Chepkwony is dedicated to nurturing the faith of all people and creating engaging programs for the church of Elohim.',
   },
   {
-    name: 'Michael Williams',
-    role: 'Youth Pastor',
-    description: 'Michael is dedicated to nurturing the faith of our young people and creating engaging programs for teens.',
+    name: 'Amos Rono',
+    role: 'Secretary General',
+    description: 'Amos is commited to the Jerusalem Church of Elohim as our Secretary General and programs for the church.',
   },
   {
-    name: 'Emily Davis',
-    role: 'Children\'s Ministry Director',
-    description: 'Emily creates a fun and safe environment where children can learn about God\'s love.',
+    name: '--------',
+    role: '-----------------',
+    description: ' creates a fun and safe environment where children can learn about God\'s love.',
   },
 ];
 
@@ -61,10 +61,10 @@ export default function AboutPage() {
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="mx-auto max-w-3xl text-center">
             <h1 className="mb-6 text-4xl font-bold tracking-tight md:text-5xl">
-              About Grace Church
+              About Jerusalem Church of Elohim
             </h1>
             <p className="text-lg text-muted-foreground leading-relaxed">
-              For over 50 years, Grace Church has been a beacon of hope and faith in our community.
+              For many years, Jerusalem Church of Elohim has been a beacon of hope and faith in our community.
               We are a diverse family united by our love for God and one another.
             </p>
           </div>
@@ -84,9 +84,10 @@ export default function AboutPage() {
               </CardHeader>
               <CardContent>
                 <p className="text-muted-foreground leading-relaxed">
-                  To love God wholeheartedly, to love others unconditionally, and to make disciples
-                  who transform their communities through faith, hope, and love. We exist to glorify
-                  God and help people discover and develop a personal relationship with Jesus Christ.
+                  To proclaim the truth of ELOHIM and the teachings of the Messiah, guiding all people 
+                  into the righteousness, repentance and obedience to his commandments. We are committed 
+                  to nurturing spiritual growth, strengthening faith and preparing believers for the Kingdom
+                  through sound doctrine, fellowship and holy living.
                 </p>
               </CardContent>
             </Card>
@@ -99,9 +100,9 @@ export default function AboutPage() {
               </CardHeader>
               <CardContent>
                 <p className="text-muted-foreground leading-relaxed">
-                  To be a thriving, multigenerational church where every person experiences God&apos;s
-                  transforming love and is empowered to impact their world. We envision a community
-                  marked by authentic worship, deep relationships, and meaningful service.
+                  To be a holy and united church, firmly rooted in the truth of ELOHIM, shining as a light
+                  to the nations and raising a generation that walks in righteousness, faithfulness and obedience
+                  ready for the coming Messiah.
                 </p>
               </CardContent>
             </Card>
@@ -116,21 +117,34 @@ export default function AboutPage() {
             <h2 className="mb-8 text-center text-3xl font-bold md:text-4xl">Our History</h2>
             <div className="prose prose-gray mx-auto max-w-none">
               <p className="text-muted-foreground leading-relaxed mb-4">
-                Grace Church was founded in 1975 by a small group of families who shared a vision
-                for a church that would be rooted in Scripture and committed to loving their neighbors.
-                What began as weekly gatherings in a living room has grown into a vibrant congregation
-                of over 500 members.
+                The Jerusalem Church of Elohim – Kenya was established in the year 2010 in Kericho 
+                through a united vision of at least fifty elders who were inspired to restore true worship 
+                and the original teachings of Scripture. This foundational gathering marked the beginning of a 
+                growing spiritual movement committed to honoring ELOHIM in truth and obedience.
+                At its inception, Pastor Elijah Kiprono Soi was divinely mandated and appointed as the General Overseer, 
+                entrusted with providing spiritual leadership, guidance, and doctrinal direction for the church. Under his leadership, 
+                the church experienced immediate growth and stability.
+                By the time of its establishment, the church had already gathered approximately 4,000 members, 
+                demonstrating a strong foundation and widespread acceptance of its teachings. Over the years, through evangelism, 
+                discipleship, and steadfast adherence to biblical principles, the church has grown significantly and 
+                currently boasts over 15,000 members across various regions..
               </p>
               <p className="text-muted-foreground leading-relaxed mb-4">
-                Over the decades, we have weathered challenges and celebrated countless blessings.
-                We have seen lives transformed, families strengthened, and communities served.
-                Our current building was completed in 1995 and has been a hub of worship, learning,
-                and fellowship ever since.
+                The church derives its doctrines and spiritual guidance from the Jerusalem Church of Eloim – Israel, 
+                reflecting a commitment to maintaining the original faith and practices as delivered from Jerusalem. 
+                This aligns with the broader biblical pattern where the early assembly drew teaching and direction from 
+                Jerusalem (Acts 2), a model still valued among similar faith communities today.
+                Cogmers
+                In its mission to expand the Kingdom, the church has extended its presence beyond Kenya, successfully establishing branches in:
+                -Uganda
+                -Rwanda.
               </p>
               <p className="text-muted-foreground leading-relaxed">
-                Today, Grace Church continues to grow and evolve while staying true to our founding
-                principles. We remain committed to preaching the Gospel, caring for one another,
-                and reaching out to those who have yet to experience God&apos;s amazing grace.
+                Efforts are currently ongoing to establish the ministry in Burundi, as part of its regional expansion vision.
+                The Jerusalem Church of Eloim – Kenya is also known for its strong commitment to nurturing different groups within the body of believers. 
+                The church organizes annual conferences for youths and women, providing spiritual empowerment, teaching, and fellowship that strengthens the entire congregation.
+                Since its founding, the church has remained steadfast in its mission to uphold holiness, unity, and the truth of Scripture, continuing to grow both 
+                spiritually and numerically under the guidance of its leadership..
               </p>
             </div>
           </div>
@@ -210,7 +224,7 @@ export default function AboutPage() {
               <div className="rounded-lg border p-6">
                 <h3 className="mb-2 font-semibold">God</h3>
                 <p className="text-sm text-muted-foreground">
-                  We believe in one God, eternally existing in three persons: Father, Son, and Holy Spirit.
+                  We believe in one God: Father, Son, and Holy Spirit.
                 </p>
               </div>
               <div className="rounded-lg border p-6">

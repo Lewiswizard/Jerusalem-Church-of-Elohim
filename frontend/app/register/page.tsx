@@ -67,9 +67,9 @@ export default function RegisterPage() {
           <div className="mx-auto mb-4 flex h-12 w-12 items-center justify-center rounded-lg bg-primary text-primary-foreground">
             <UserPlus className="h-6 w-6" />
           </div>
-          <CardTitle className="text-2xl">Join Our Community</CardTitle>
+          <CardTitle className="text-2xl">Join Elohim Community</CardTitle>
           <CardDescription>
-            Create an account to become a member of Grace Church
+            Create an account to become a member of Elohim Church
           </CardDescription>
         </CardHeader>
         <CardContent>
@@ -83,7 +83,7 @@ export default function RegisterPage() {
                   value={formData.first_name}
                   onChange={handleChange}
                   required
-                  placeholder="John"
+                  placeholder=""
                   autoComplete="given-name"
                 />
               </div>
@@ -95,7 +95,7 @@ export default function RegisterPage() {
                   value={formData.last_name}
                   onChange={handleChange}
                   required
-                  placeholder="Doe"
+                  placeholder=""
                   autoComplete="family-name"
                 />
               </div>
@@ -109,7 +109,7 @@ export default function RegisterPage() {
                 value={formData.email}
                 onChange={handleChange}
                 required
-                placeholder="your@email.com"
+                placeholder=""
                 autoComplete="email"
               />
             </div>
@@ -122,7 +122,7 @@ export default function RegisterPage() {
                 value={formData.password}
                 onChange={handleChange}
                 required
-                placeholder="Create a password"
+                placeholder=""
                 autoComplete="new-password"
               />
             </div>
@@ -135,7 +135,7 @@ export default function RegisterPage() {
                 value={formData.confirm_password}
                 onChange={handleChange}
                 required
-                placeholder="Confirm your password"
+                placeholder=""
                 autoComplete="new-password"
               />
             </div>

@@ -11,10 +11,10 @@ const inter = Inter({ subsets: ['latin'], variable: '--font-inter' });
 
 export const metadata: Metadata = {
   title: {
-    default: 'Grace Church | A Community of Faith',
-    template: '%s | Grace Church',
+    default: 'Elohim Church | A Community of Faith',
+    template: '%s | Elohim Church',
   },
-  description: 'Welcome to Grace Church - a welcoming community of faith, growing together in love and service. Join us for worship, fellowship, and spiritual growth.',
+  description: 'Welcome to Elohim Church - a welcoming community of faith, growing together in love and service. Join us for worship, fellowship, and spiritual growth.',
   keywords: ['church', 'faith', 'community', 'worship', 'sermons', 'events', 'Christian'],
   icons: {
     icon: [

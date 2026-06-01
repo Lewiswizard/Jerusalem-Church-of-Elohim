@@ -145,7 +145,7 @@ export default function SermonsPage() {
                 <BookOpen className="mx-auto mb-4 h-12 w-12 text-muted-foreground" />
                 <h3 className="mb-2 text-lg font-semibold">No Sermons Available</h3>
                 <p className="text-muted-foreground">
-                  Check back soon for new messages from our pastors.
+                  Check back soon for new messages from our Jerusalem Church of Elohim pastors.
                 </p>
               </CardContent>
             </Card>

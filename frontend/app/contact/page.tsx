@@ -53,7 +53,7 @@ export default function ContactPage() {
             </h1>
             <p className="text-lg text-muted-foreground leading-relaxed">
               We&apos;d love to hear from you. Whether you have questions, prayer requests,
-              or just want to say hello, feel free to reach out.
+              or just want to say hello, feel free to reach out to Jerusalem Church of Elohim.
             </p>
           </div>
         </div>
@@ -96,7 +96,7 @@ export default function ContactPage() {
                           value={formData.name}
                           onChange={handleChange}
                           required
-                          placeholder="Your name"
+                          placeholder=""
                         />
                       </div>
                       <div className="flex flex-col gap-2">
@@ -108,7 +108,7 @@ export default function ContactPage() {
                           value={formData.email}
                           onChange={handleChange}
                           required
-                          placeholder="your@email.com"
+                          placeholder=""
                         />
                       </div>
                       <div className="flex flex-col gap-2">
@@ -118,7 +118,7 @@ export default function ContactPage() {
                           name="subject"
                           value={formData.subject}
                           onChange={handleChange}
-                          placeholder="What is this regarding?"
+                          placeholder=""
                         />
                       </div>
                       <div className="flex flex-col gap-2">
@@ -165,9 +165,9 @@ export default function ContactPage() {
                   <div className="flex items-start gap-3">
                     <MapPin className="mt-0.5 h-5 w-5 text-primary" />
                     <div>
-                      <p className="font-medium">Grace Church</p>
-                      <p className="text-muted-foreground">123 Faith Street</p>
-                      <p className="text-muted-foreground">Springfield, IL 62701</p>
+                      <p className="font-medium">Jerusalem Church of Elohim</p>
+                      <p className="text-muted-foreground">Nairobi</p>
+                      <p className="text-muted-foreground">Nairobi, Kenya</p>
                     </div>
                   </div>
                 </CardContent>
@@ -183,7 +183,7 @@ export default function ContactPage() {
                     <div>
                       <p className="font-medium">Phone</p>
                       <a href="tel:+15551234567" className="text-muted-foreground hover:text-foreground transition-colors">
-                        (555) 123-4567
+                        (254) 702-174 656
                       </a>
                     </div>
                   </div>
@@ -192,7 +192,7 @@ export default function ContactPage() {
                     <div>
                       <p className="font-medium">Email</p>
                       <a href="mailto:info@gracechurch.com" className="text-muted-foreground hover:text-foreground transition-colors">
-                        info@gracechurch.com
+                        info@elohimchurch.com
                       </a>
                     </div>
                   </div>
@@ -256,7 +256,7 @@ export default function ContactPage() {
                 Interactive map would be displayed here
               </p>
               <p className="text-sm text-muted-foreground">
-                123 Faith Street, Springfield, IL 62701
+                Nairobi, Kenya
               </p>
             </div>
           </div>

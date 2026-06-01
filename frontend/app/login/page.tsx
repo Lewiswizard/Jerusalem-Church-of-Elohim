@@ -63,7 +63,7 @@ export default function LoginPage() {
                 value={formData.email}
                 onChange={handleChange}
                 required
-                placeholder="your@email.com"
+                placeholder=""
                 autoComplete="email"
               />
             </div>
@@ -78,7 +78,7 @@ export default function LoginPage() {
                 value={formData.password}
                 onChange={handleChange}
                 required
-                placeholder="Enter your password"
+                placeholder=""
                 autoComplete="current-password"
               />
             </div>
@@ -104,12 +104,12 @@ export default function LoginPage() {
             </div>
             <div className="relative flex justify-center text-xs uppercase">
               <span className="bg-card px-2 text-muted-foreground">
-                New to Grace Church?
+                New to Elohim Church?
               </span>
             </div>
           </div>
           <Button variant="outline" className="w-full" asChild>
-            <Link href="/register">Create an Account</Link>
+            <Link href="/register">Create Account</Link>
           </Button>
         </CardFooter>
       </Card>

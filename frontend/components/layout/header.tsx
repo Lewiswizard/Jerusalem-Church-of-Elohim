@@ -102,7 +102,7 @@ export function Header() {
                 <Link href="/login">Sign In</Link>
               </Button>
               <Button asChild>
-                <Link href="/register">Join Us</Link>
+                <Link href="/register">Join Elohim</Link>
               </Button>
             </>
           )}
@@ -176,7 +176,7 @@ export function Header() {
                     onClick={() => setMobileMenuOpen(false)}
                     className="rounded-md bg-primary px-4 py-3 text-center text-base font-medium text-primary-foreground"
                   >
-                    Join Us
+                    Join Elohim
                   </Link>
                 </>
               )}
