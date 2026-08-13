@@ -32,7 +32,7 @@ export default function HomePage() {
         <div className="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="mx-auto max-w-3xl text-center">
             <Badge variant="secondary" className="mb-6">
-              Join us this Sunday at 9 AM or 11 AM
+              Join us this Saturday at 9 AM or 11 AM
             </Badge>
             <h1 className="mb-6 text-4xl font-bold tracking-tight text-balance sm:text-5xl md:text-6xl">
               Welcome to Jerusalem Church of Elohim
@@ -63,7 +63,7 @@ export default function HomePage() {
             <Card className="text-center">
               <CardContent className="pt-6">
                 <Clock className="mx-auto mb-3 h-8 w-8 text-primary" />
-                <h3 className="font-semibold">Sunday Worship</h3>
+                <h3 className="font-semibold">Saturday Worship</h3>
                 <p className="text-muted-foreground">9:00 AM & 11:00 AM</p>
               </CardContent>
             </Card>
