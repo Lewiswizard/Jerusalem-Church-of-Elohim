@@ -117,17 +117,12 @@ export default function AboutPage() {
             <h2 className="mb-8 text-center text-3xl font-bold md:text-4xl">Our History</h2>
             <div className="prose prose-gray mx-auto max-w-none">
               <p className="text-muted-foreground leading-relaxed mb-4">
-                The Jerusalem Church of Elohim – Kenya was established in the year 2010 in Kericho 
-                through a united vision of at least fifty elders who were inspired to restore true worship 
-                and the original teachings of Scripture. This foundational gathering marked the beginning of a 
-                growing spiritual movement committed to honoring ELOHIM in truth and obedience.
-                At its inception, Pastor Elijah Kiprono Soi was divinely mandated and appointed as the General Overseer, 
-                entrusted with providing spiritual leadership, guidance, and doctrinal direction for the church. Under his leadership, 
-                the church experienced immediate growth and stability.
-                By the time of its establishment, the church had already gathered approximately 4,000 members, 
-                demonstrating a strong foundation and widespread acceptance of its teachings. Over the years, through evangelism, 
-                discipleship, and steadfast adherence to biblical principles, the church has grown significantly and 
-                currently boasts over 15,000 members across various regions..
+                A brief history of the Jerusalem Church of ELOHIM in Kenya (also known in some records as the Church of God Seventh Day – Jerusalem) is as follows:
+The church traces its roots to the Church of God in Jerusalem, Israel. In 1959, a group of Kenyan Sabbath-keeping believers began corresponding with the Church of God headquarters in Jerusalem after receiving its Bible literature. They desired to learn more about its teachings and requested fellowship with the church. 
+In August 1970, Elder A. M. Shoemaker, who had been sent from Jerusalem, Israel, visited Kenya. During this visit he baptized many believers and ordained 17 Kenyan ministers, marking the formal establishment of the Jerusalem Church of God in Kenya.
+Following this foundation, the church spread rapidly to many parts of Kenya through local evangelism. It remained committed to observing the seventh-day Sabbath, keeping the biblical festivals, and teaching the Bible as its supreme authority. Over the years, the church established congregations across the country and later extended missionary work to neighboring countries such as Uganda, Tanzania, Rwanda, Burundi, Zambia, and the Democratic Republic of the Congo.
+Google Sites +1
+Today, the Jerusalem Church of God in Kenya continues to emphasize obedience to the Scriptures, the Ten Commandments, the seventh-day Sabbath, biblical holy days, and the hope of the coming Kingdom of Elohim.
               </p>
               <p className="text-muted-foreground leading-relaxed mb-4">
                 The church derives its doctrines and spiritual guidance from the Jerusalem Church of Eloim – Israel, 
